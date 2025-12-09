@@ -1,0 +1,17 @@
+﻿<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ChatBot.MainPage">
+
+    <VerticalStackLayout Padding="20" Spacing="20">
+
+        <Entry x:Name="MessageEntry" Placeholder="Upiši pitanje" />
+
+        <Button Text="Pošalji" Clicked="OnSendClicked" />
+
+        <Label x:Name="ResponseLabel"
+               Text="..."
+               LineBreakMode="WordWrap"
+               FontSize="20" />
+
+    </VerticalStackLayout>
+</ContentPage>
